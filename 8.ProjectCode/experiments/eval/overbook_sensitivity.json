@@ -1,0 +1,38 @@
+[
+  {
+    "cap": 0.0,
+    "utilisation": 0.7935,
+    "overflow_days_rate": 0.0,
+    "mean_extra_bookings": 0.0
+  },
+  {
+    "cap": 0.05,
+    "utilisation": 0.8327,
+    "overflow_days_rate": 0.0,
+    "mean_extra_bookings": 2.0
+  },
+  {
+    "cap": 0.1,
+    "utilisation": 0.8724,
+    "overflow_days_rate": 0.0067,
+    "mean_extra_bookings": 4.0
+  },
+  {
+    "cap": 0.15,
+    "utilisation": 0.9114,
+    "overflow_days_rate": 0.04,
+    "mean_extra_bookings": 6.0
+  },
+  {
+    "cap": 0.2,
+    "utilisation": 0.9451,
+    "overflow_days_rate": 0.2033,
+    "mean_extra_bookings": 7.98
+  },
+  {
+    "cap": 0.3,
+    "utilisation": 0.9668,
+    "overflow_days_rate": 0.39,
+    "mean_extra_bookings": 9.7
+  }
+]
